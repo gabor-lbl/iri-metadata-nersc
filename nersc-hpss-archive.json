@@ -1,0 +1,49 @@
+{
+  "id": "nersc-hpss-archive",
+  "name": "NERSC HPSS Archive",
+  "description": "High Performance Storage System (HPSS) tape-based archive for long-term storage of inactive and important data. In use at NERSC since 1998.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:storage:object",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/nersc-hpss-archive",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "storage_technology": "urn:doe-iri:storage:system-technology:hpss",
+    "storage_architecture": [
+      "urn:doe-iri:storage:system-architecture:hierarchical"
+    ],
+    "storage_capabilities": [
+      "urn:doe-iri:storage:system-capability:tape-archive",
+      "urn:doe-iri:storage:system-capability:long-term-retention"
+    ],
+    "media_types": [
+      "urn:doe-iri:storage:media-type:tape"
+    ],
+    "tier": "urn:doe-iri:storage:tier:archive",
+    "access_model": "user-based",
+    "purge_policy": {
+      "enabled": false
+    },
+    "backup_policy": {
+      "enabled": false,
+      "note": "Archive system itself, not backed up"
+    },
+    "usage_guidelines": "For long-term storage of infrequently accessed data",
+    "access_tools": [
+      "hsi",
+      "htar"
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/nersc-hpss-archive",
+      "profile": "https://iri.science/profiles/resource-definition/storage/object"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    }
+  }
+}

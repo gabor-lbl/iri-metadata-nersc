@@ -1,0 +1,68 @@
+[
+  {
+    "id": "perlmutter-compute",
+    "name": "Perlmutter HPC System",
+    "resource_type": "urn:doe-iri:resource:compute:system",
+    "file": "nersc-perlmutter-compute.json"
+  },
+  {
+    "id": "perlmutter-gpu-node",
+    "name": "Perlmutter GPU Compute Node",
+    "resource_type": "urn:doe-iri:resource:compute:node",
+    "file": "nersc-perlmutter-gpu-node.json"
+  },
+  {
+    "id": "perlmutter-cpu-node",
+    "name": "Perlmutter CPU Compute Node",
+    "resource_type": "urn:doe-iri:resource:compute:node",
+    "file": "nersc-perlmutter-cpu-node.json"
+  },
+  {
+    "id": "perlmutter-gpu-node-gpu-0",
+    "name": "Perlmutter NVIDIA A100 GPU",
+    "resource_type": "urn:doe-iri:resource:compute:gpu",
+    "file": "nersc-perlmutter-a100-gpu.json"
+  },
+  {
+    "id": "perlmutter-scratch-storage",
+    "name": "Perlmutter Scratch Storage System",
+    "resource_type": "urn:doe-iri:resource:storage:system",
+    "file": "nersc-perlmutter-scratch-storage.json"
+  },
+  {
+    "id": "perlmutter-scratch-filesystem",
+    "name": "Perlmutter Scratch Filesystem",
+    "resource_type": "urn:doe-iri:resource:storage:filesystem",
+    "file": "nersc-perlmutter-scratch-filesystem.json"
+  },
+  {
+    "id": "nersc-global-home-filesystem",
+    "name": "NERSC Global Home Filesystem",
+    "resource_type": "urn:doe-iri:resource:storage:filesystem",
+    "file": "nersc-global-home-filesystem.json"
+  },
+  {
+    "id": "nersc-community-filesystem",
+    "name": "NERSC Community File System (CFS)",
+    "resource_type": "urn:doe-iri:resource:storage:filesystem",
+    "file": "nersc-community-filesystem.json"
+  },
+  {
+    "id": "nersc-global-common-filesystem",
+    "name": "NERSC Global Common Filesystem",
+    "resource_type": "urn:doe-iri:resource:storage:filesystem",
+    "file": "nersc-global-common-filesystem.json"
+  },
+  {
+    "id": "nersc-dtn-service",
+    "name": "NERSC Data Transfer Node Service",
+    "resource_type": "urn:doe-iri:resource:service:dtn",
+    "file": "nersc-dtn-service.json"
+  },
+  {
+    "id": "nersc-hpss-archive",
+    "name": "NERSC HPSS Archive",
+    "resource_type": "urn:doe-iri:resource:storage:object",
+    "file": "nersc-hpss-archive.json"
+  }
+]

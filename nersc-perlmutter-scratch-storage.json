@@ -1,0 +1,53 @@
+{
+  "id": "perlmutter-scratch-storage",
+  "name": "Perlmutter Scratch Storage System",
+  "description": "All-flash Lustre parallel storage system for high-performance temporary storage.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:storage:system",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-scratch-storage",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "storage_technology": "urn:doe-iri:storage:system-technology:lustre",
+    "storage_architecture": [
+      "urn:doe-iri:storage:system-architecture:distributed",
+      "urn:doe-iri:storage:system-architecture:clustered"
+    ],
+    "storage_capabilities": [
+      "urn:doe-iri:storage:system-capability:parallel-io",
+      "urn:doe-iri:storage:system-capability:striping"
+    ],
+    "media_types": [
+      "urn:doe-iri:storage:media-type:solid-state"
+    ],
+    "capacity_gib": 46137344,
+    "capacity_pb": 44,
+    "aggregate_bandwidth_read_tbs": 7.8,
+    "aggregate_bandwidth_write_tbs": 6.6,
+    "max_iops": 4000000,
+    "iops_block_size_kib": 4,
+    "metadata_servers": 16,
+    "object_storage_targets": 370,
+    "vendor": "HPE",
+    "product": "ClusterStor E1000",
+    "filesystem_type": "Lustre"
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-scratch-storage",
+      "profile": "https://iri.science/profiles/resource-definition/storage/system"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:provides-filesystem": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-scratch-filesystem",
+        "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+      }
+    ]
+  }
+}

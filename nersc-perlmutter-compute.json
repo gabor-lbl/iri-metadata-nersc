@@ -1,0 +1,67 @@
+{
+  "id": "perlmutter-compute",
+  "name": "Perlmutter HPC System",
+  "description": "HPE Cray EX supercomputer at NERSC with GPU-accelerated and CPU-only nodes, named in honor of Nobel laureate Saul Perlmutter.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:compute:system",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-compute",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "system_capabilities": [
+      "urn:doe-iri:compute:system-capability:batch-scheduling",
+      "urn:doe-iri:compute:system-capability:interactive-access",
+      "urn:doe-iri:compute:system-capability:container-execution",
+      "urn:doe-iri:compute:system-capability:accelerator-support"
+    ],
+    "configured_node_count": 4608,
+    "configured_cpu_core_count": 512000,
+    "configured_gpu_count": 7168,
+    "configured_memory_gib": 1986560,
+    "vendor": "HPE",
+    "product": "Cray EX",
+    "version": "Shasta",
+    "interconnect": "HPE Slingshot 11",
+    "interconnect_topology": "dragonfly-3-hop",
+    "aggregate_peak_fp64_pflops": 89.4,
+    "partitions": [
+      {
+        "name": "GPU",
+        "node_count": 1792,
+        "description": "GPU-accelerated partition with AMD EPYC CPUs and NVIDIA A100 GPUs"
+      },
+      {
+        "name": "CPU",
+        "node_count": 3072,
+        "description": "CPU-only partition with dual AMD EPYC processors"
+      },
+      {
+        "name": "Login",
+        "node_count": 40,
+        "description": "Login nodes with CPU and GPU access"
+      }
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-compute",
+      "profile": "https://iri.science/profiles/resource-definition/compute/system"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:has-node": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node",
+        "profile": "https://iri.science/profiles/resource-definition/compute/node"
+      },
+      {
+        "href": "/api/v2/status/resources/perlmutter-cpu-node",
+        "profile": "https://iri.science/profiles/resource-definition/compute/node"
+      }
+    ]
+  }
+}

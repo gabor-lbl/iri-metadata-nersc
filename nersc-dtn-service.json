@@ -1,0 +1,80 @@
+{
+  "id": "nersc-dtn-service",
+  "name": "NERSC Data Transfer Node Service",
+  "description": "Dedicated data transfer service for high-performance movement between NERSC storage and external sites via ESnet 100Gb network.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:service:dtn",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/nersc-dtn-service",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "dtn_technology": "urn:doe-iri:service:dtn-technology:globus",
+    "transfer_protocols": [
+      "urn:doe-iri:service:transfer-protocol:ssh",
+      "urn:doe-iri:service:transfer-protocol:gridftp",
+      "urn:doe-iri:service:transfer-protocol:globus"
+    ],
+    "transfer_endpoints": [
+      {
+        "url": "dtn01.nersc.gov",
+        "protocol": "urn:doe-iri:service:transfer-protocol:ssh",
+        "name": "NERSC DTN SSH endpoint"
+      },
+      {
+        "url": "dtn02.nersc.gov",
+        "protocol": "urn:doe-iri:service:transfer-protocol:ssh",
+        "name": "NERSC DTN SSH endpoint"
+      },
+      {
+        "url": "dtn03.nersc.gov",
+        "protocol": "urn:doe-iri:service:transfer-protocol:ssh",
+        "name": "NERSC DTN SSH endpoint"
+      },
+      {
+        "url": "dtn04.nersc.gov",
+        "protocol": "urn:doe-iri:service:transfer-protocol:ssh",
+        "name": "NERSC DTN SSH endpoint"
+      }
+    ],
+    "node_count": 4,
+    "network_configuration": {
+      "internet_links": 2,
+      "internet_bandwidth_gbs": 100,
+      "internal_storage_links": 2,
+      "internal_storage_bandwidth_gbs": 100
+    },
+    "accessible_filesystems": [
+      "Global Homes",
+      "Global Common",
+      "Community File System (CFS)",
+      "Perlmutter Scratch",
+      "HPSS"
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/nersc-dtn-service",
+      "profile": "https://iri.science/profiles/resource-definition/service/dtn"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:accesses-mount": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-scratch-filesystem",
+        "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+      },
+      {
+        "href": "/api/v2/status/resources/nersc-global-home-filesystem",
+        "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+      },
+      {
+        "href": "/api/v2/status/resources/nersc-community-filesystem",
+        "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+      }
+    ]
+  }
+}

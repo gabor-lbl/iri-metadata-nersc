@@ -1,0 +1,79 @@
+{
+  "id": "perlmutter-gpu-node",
+  "name": "Perlmutter GPU Compute Node",
+  "description": "Representative GPU-accelerated compute node with AMD EPYC Milan CPU and NVIDIA A100 GPUs.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:compute:node",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-gpu-node",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "node_roles": [
+      "urn:doe-iri:compute:node-role:compute"
+    ],
+    "memory_gib": 256,
+    "local_storage_gib": 0,
+    "cpu_socket_count": 1,
+    "cpu_core_count": 64,
+    "gpu_count": 4,
+    "vendor": "HPE",
+    "product": "Cray EX GPU Node",
+    "model": "AMD EPYC 7763 + NVIDIA A100",
+    "cpu_details": {
+      "model": "AMD EPYC 7763",
+      "architecture": "Milan",
+      "cores_per_socket": 64,
+      "memory_bandwidth_gbs": 204.8
+    },
+    "gpu_details": {
+      "model": "NVIDIA A100",
+      "architecture": "Ampere",
+      "memory_per_gpu_gib": 40,
+      "gpu_memory_bandwidth_gbs": 1555,
+      "nvlink_generation": 3,
+      "nvlink_connections_per_pair": 4
+    },
+    "network_details": {
+      "nic_count": 4,
+      "nic_type": "HPE Slingshot 11 Cassini",
+      "nic_bandwidth_gbs": 200,
+      "nic_connection": "PCIe 4.0"
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-gpu-node",
+      "profile": "https://iri.science/profiles/resource-definition/compute/node"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:has-cpu": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node-cpu-0",
+        "profile": "https://iri.science/profiles/resource-definition/compute/cpu"
+      }
+    ],
+    "iri:has-gpu": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node-gpu-0",
+        "profile": "https://iri.science/profiles/resource-definition/compute/gpu"
+      },
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node-gpu-1",
+        "profile": "https://iri.science/profiles/resource-definition/compute/gpu"
+      },
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node-gpu-2",
+        "profile": "https://iri.science/profiles/resource-definition/compute/gpu"
+      },
+      {
+        "href": "/api/v2/status/resources/perlmutter-gpu-node-gpu-3",
+        "profile": "https://iri.science/profiles/resource-definition/compute/gpu"
+      }
+    ]
+  }
+}

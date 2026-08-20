@@ -1,0 +1,38 @@
+{
+  "id": "nersc-global-common-filesystem",
+  "name": "NERSC Global Common Filesystem",
+  "description": "Performant platform for software installation and code compilation. Mounted read-only on Perlmutter compute nodes.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:storage:filesystem",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/nersc-global-common-filesystem",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "filesystem_scope": "urn:doe-iri:storage:filesystem-scope:network",
+    "filesystem_architecture": [
+      "urn:doe-iri:storage:filesystem-architecture:distributed"
+    ],
+    "filesystem_capabilities": [
+      "urn:doe-iri:storage:filesystem-capability:shared-namespace"
+    ],
+    "tier": "urn:doe-iri:storage:tier:software",
+    "mount_path": "/global/common",
+    "purge_policy": {
+      "enabled": false
+    },
+    "access_model": "read-only on compute nodes",
+    "usage_guidelines": "For software stacks, conda environments, and applications with many small files"
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/nersc-global-common-filesystem",
+      "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    }
+  }
+}

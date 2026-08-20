@@ -1,0 +1,47 @@
+{
+  "id": "perlmutter-gpu-node-gpu-0",
+  "name": "Perlmutter NVIDIA A100 GPU",
+  "description": "NVIDIA A100 Ampere GPU with 40GB HBM2 memory.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:compute:gpu",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-gpu-node-gpu-0",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "programming_interfaces": [
+      "urn:doe-iri:compute:gpu-programming-interface:cuda",
+      "urn:doe-iri:compute:gpu-programming-interface:hip"
+    ],
+    "memory_gib": 40,
+    "memory_type": "HBM2",
+    "memory_bandwidth_gbs": 1555,
+    "vendor": "NVIDIA",
+    "model": "A100",
+    "architecture": "Ampere",
+    "compute_capability": "8.0",
+    "performance": {
+      "fp32_tflops": 19.5,
+      "fp64_tflops": 9.7,
+      "tf32_tensor_tflops": 155.9,
+      "fp16_tensor_tflops": 311.9,
+      "fp64_tensor_tflops": 19.5
+    },
+    "nvlink": {
+      "generation": 3,
+      "connections_per_pair": 4,
+      "bandwidth_per_link_gbs": 25
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-gpu-node-gpu-0",
+      "profile": "https://iri.science/profiles/resource-definition/compute/gpu"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "perlmutter-cpu-node",
+  "name": "Perlmutter CPU Compute Node",
+  "description": "Representative CPU-only compute node with dual AMD EPYC Milan processors.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:compute:node",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-cpu-node",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "node_roles": [
+      "urn:doe-iri:compute:node-role:compute"
+    ],
+    "memory_gib": 512,
+    "local_storage_gib": 0,
+    "cpu_socket_count": 2,
+    "cpu_core_count": 128,
+    "gpu_count": 0,
+    "vendor": "HPE",
+    "product": "Cray EX CPU Node",
+    "model": "Dual AMD EPYC 7763",
+    "cpu_details": {
+      "model": "AMD EPYC 7763",
+      "architecture": "Milan",
+      "cores_per_socket": 64,
+      "memory_bandwidth_gbs_per_socket": 204.8,
+      "instruction_set": "AVX2",
+      "gflops_per_core": 39.2,
+      "tflops_per_socket": 2.51,
+      "numa_domains_per_socket": 4
+    },
+    "network_details": {
+      "nic_count": 1,
+      "nic_type": "HPE Slingshot 11 Cassini",
+      "nic_bandwidth_gbs": 200,
+      "nic_connection": "PCIe 4.0"
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-cpu-node",
+      "profile": "https://iri.science/profiles/resource-definition/compute/node"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:has-cpu": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-cpu-node-cpu-0",
+        "profile": "https://iri.science/profiles/resource-definition/compute/cpu"
+      },
+      {
+        "href": "/api/v2/status/resources/perlmutter-cpu-node-cpu-1",
+        "profile": "https://iri.science/profiles/resource-definition/compute/cpu"
+      }
+    ]
+  }
+}

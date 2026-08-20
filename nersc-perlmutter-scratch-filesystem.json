@@ -1,0 +1,53 @@
+{
+  "id": "perlmutter-scratch-filesystem",
+  "name": "Perlmutter Scratch Filesystem",
+  "description": "High-performance all-flash scratch filesystem for active workloads. Files not accessed within 8 weeks are subject to purging.",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:storage:filesystem",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/perlmutter-scratch-filesystem",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "filesystem_scope": "urn:doe-iri:storage:filesystem-scope:network",
+    "filesystem_architecture": [
+      "urn:doe-iri:storage:filesystem-architecture:distributed",
+      "urn:doe-iri:storage:filesystem-architecture:clustered"
+    ],
+    "filesystem_capabilities": [
+      "urn:doe-iri:storage:filesystem-capability:parallel-io",
+      "urn:doe-iri:storage:filesystem-capability:direct-io",
+      "urn:doe-iri:storage:filesystem-capability:data-striping",
+      "urn:doe-iri:storage:filesystem-capability:shared-namespace"
+    ],
+    "filesystem_technology": "urn:doe-iri:storage:filesystem-technology:lustre",
+    "tier": "urn:doe-iri:storage:tier:scratch",
+    "media_types": [
+      "urn:doe-iri:storage:media-type:solid-state"
+    ],
+    "purge_policy": {
+      "enabled": true,
+      "purge_threshold_weeks": 8,
+      "purge_criteria": "atime"
+    },
+    "mount_path": "/pscratch",
+    "environment_variable": "$PSCRATCH"
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/perlmutter-scratch-filesystem",
+      "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    },
+    "iri:has-mount": [
+      {
+        "href": "/api/v2/status/resources/perlmutter-scratch-mount",
+        "profile": "https://iri.science/profiles/resource-definition/storage/mount"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "nersc-community-filesystem",
+  "name": "NERSC Community File System (CFS)",
+  "description": "Large, permanent, medium-performance project-based storage for sharing data within research groups and medium-term data storage (1-2 years).",
+  "last_modified": "2026-08-20T00:00:00Z",
+  "current_status": "up",
+  "resource_type": "urn:doe-iri:resource:storage:filesystem",
+  "self_uri": "https://api.nersc.gov/api/v2/status/resources/nersc-community-filesystem",
+  "site_uri": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+  "capability_uris": [],
+  "attributes": {
+    "schema_version": "1.0.0",
+    "filesystem_scope": "urn:doe-iri:storage:filesystem-scope:network",
+    "filesystem_architecture": [
+      "urn:doe-iri:storage:filesystem-architecture:distributed"
+    ],
+    "filesystem_capabilities": [
+      "urn:doe-iri:storage:filesystem-capability:snapshot",
+      "urn:doe-iri:storage:filesystem-capability:shared-namespace",
+      "urn:doe-iri:storage:filesystem-capability:quota-management"
+    ],
+    "tier": "urn:doe-iri:storage:tier:project",
+    "backup_policy": {
+      "snapshot_enabled": true
+    },
+    "mount_path": "/global/cfs/cdirs",
+    "environment_variable": "$CFS",
+    "purge_policy": {
+      "enabled": false
+    },
+    "access_model": "project-based",
+    "max_directories_per_project": 10,
+    "usage_guidelines": "For sharing data within project teams and medium-term storage"
+  },
+  "_links": {
+    "self": {
+      "href": "https://api.nersc.gov/api/v2/status/resources/nersc-community-filesystem",
+      "profile": "https://iri.science/profiles/resource-definition/storage/filesystem"
+    },
+    "iri:located-at": {
+      "href": "https://api.nersc.gov/api/v2/facility/sites/nersc",
+      "profile": "https://iri.science/profiles/facility/site"
+    }
+  }
+}
